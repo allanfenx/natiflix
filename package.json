@@ -1,0 +1,8 @@
+{
+  "name": "natflix",
+  "private": true,
+  "description": "Clone estático da landing page Natflix Fitness",
+  "scripts": {
+    "start": "python3 -m http.server 4173"
+  }
+}
