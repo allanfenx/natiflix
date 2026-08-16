@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://natflixfitness.com/sitemap.xml
+Sitemap: https://natiflix.driverfinances.com.br/sitemap.xml
